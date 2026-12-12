@@ -2,7 +2,7 @@
 
 # Vitor Yoshii
 
-### Software Engineer · Founder at [VyteTech](https://vytetech.com)
+### Software Developer · Founder @ [VyteTech](https://vytetech.com) · CTO & Co-Founder @ [EduSearch](https://edusearch.com.br)
 
 **Transformando desafios reais em software bem projetado.**
 
@@ -16,9 +16,9 @@
 
 ## Sobre mim
 
-Sou **desenvolvedor de software** e **fundador da [VyteTech](https://vytetech.com)**. Atuo na construção de soluções digitais, conectando engenharia de software, visão de produto e necessidades reais de negócio.
+Sou **desenvolvedor de software**, **fundador da [VyteTech](https://vytetech.com)** e **CTO & cofundador da [EduSearch](https://edusearch.com.br)**. Atuo na construção de soluções digitais, conectando engenharia de software, visão de produto e necessidades reais de negócio.
 
-Tenho interesse especial em **backend, APIs, sistemas web, integrações, automações e arquitetura de software**. Gosto de entender o problema antes de escolher a tecnologia — e de construir soluções que sejam claras, sustentáveis e possíveis de evoluir.
+Tenho interesse especial em **backend, APIs, sistemas web, integrações, automações, agentes de IA e arquitetura de software**. Gosto de entender o problema antes de escolher a tecnologia — e de construir soluções que sejam claras, sustentáveis e possíveis de evoluir.
 
 - **Engenharia:** desenvolvimento de aplicações, APIs REST, persistência de dados e testes.
 - **Produto:** transformação de requisitos em experiências e fluxos funcionais.
@@ -48,6 +48,20 @@ Tenho interesse especial em **backend, APIs, sistemas web, integrações, automa
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ## Projetos em destaque
+
+### [EduSearch](https://edusearch.com.br) — CTO & Co-Founder
+
+EdTech que conecta alunos e professores por meio de uma plataforma de aulas particulares. Lidero a arquitetura e o desenvolvimento do produto, incluindo marketplace, agendamento, pagamentos, integrações e segurança.
+
+**Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · Supabase  
+**Links:** [Website](https://edusearch.com.br) · [Aplicativo](https://app.edusearch.com.br)
+
+### [VyteTech](https://vytetech.com) — Founder
+
+Software house voltada à construção de sistemas web, APIs, integrações e automações para empresas, com foco em engenharia de software e evolução de produtos digitais.
+
+**Áreas:** Desenvolvimento de software · Arquitetura · Automação · Inteligência artificial  
+**Link:** [Website](https://vytetech.com)
 
 ### [Conecta Comunidade](https://github.com/vitoryoshii/conecta-comunidade)
 
