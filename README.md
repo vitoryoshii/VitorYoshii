@@ -56,20 +56,6 @@ Plataforma comunitária que aproxima pessoas que precisam de ajuda, doadores, vo
 **Stack:** Python · Flet · FastAPI · SQLModel · PostgreSQL  
 **Links:** [Repositório](https://github.com/vitoryoshii/conecta-comunidade) · [Acessar a Web/PWA](https://conecta-comunidade-web.vercel.app)
 
-### [WorkoutAPI](https://github.com/vitoryoshii/workoutapi-bootcamp-dio)
-
-API RESTful para gerenciamento de atletas, categorias e centros de treinamento, com foco em modelagem de dados e operações assíncronas.
-
-**Stack:** Python · FastAPI · SQLAlchemy Async · Pydantic  
-**Link:** [Ver código](https://github.com/vitoryoshii/workoutapi-bootcamp-dio)
-
-### [Portfólio Pessoal](https://github.com/vitoryoshii/my-page-portifolio)
-
-Aplicação web para apresentar projetos e trajetória profissional, com interface responsiva e arquitetura SPA.
-
-**Stack:** React · TypeScript · Vite · Tailwind CSS  
-**Link:** [Ver código](https://github.com/vitoryoshii/my-page-portifolio)
-
 ## Além do código
 
 Na **[VyteTech](https://vytetech.com)**, trabalho na criação de sites, sistemas, APIs, integrações e produtos digitais para empresas. Minha atuação combina implementação técnica, organização de soluções e decisões de arquitetura.
